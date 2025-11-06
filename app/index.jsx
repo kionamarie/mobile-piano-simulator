@@ -1,7 +1,7 @@
 import { StatusBar } from 'expo-status-bar';
 import { Image, StyleSheet, Text, View } from 'react-native';
 import { Link } from 'expo-router';
-import logo from './assets/logo.png';
+import logo from '../assets/logo.png'
 
 export default function App() {
   return (
@@ -9,7 +9,6 @@ export default function App() {
       <Image source={logo} style={styles.image} />
       <Text style={styles.title}>Piano Simulator</Text>
       <Link href={"/piano"} style={[styles.button, styles.buttonText]}>Play</Link>
-      {/* <StatusBar style="auto" /> */}
     </View>
   );
 }
@@ -17,7 +16,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: 'goldenrod',
+    backgroundColor: 'black',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -32,6 +31,7 @@ const styles = StyleSheet.create({
     fontSize: 32,
     fontWeight: 'bold',
     bottom: 650,
+    fontFamily: 'Futura',
   },
   button: {
     position: 'absolute',
@@ -45,10 +45,11 @@ const styles = StyleSheet.create({
   },
   buttonText: {
     textAlign: 'center',
-    paddingVertical: 10,
+    paddingVertical: 7,
     color: 'white',
     fontWeight: 'bold',
     fontSize: 24,
+    fontFamily: 'Futura',
   },
   image: {
     width: '100%', 

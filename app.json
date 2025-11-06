@@ -1,6 +1,7 @@
 {
   "expo": {
     "name": "piano_simulator",
+    "scheme": "piano_simulator",
     "slug": "piano_simulator",
     "version": "1.0.0",
     "orientation": "portrait",
