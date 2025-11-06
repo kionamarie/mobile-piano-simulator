@@ -1,11 +1,15 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { Image, StyleSheet, Text, View } from 'react-native';
+import { Link } from 'expo-router';
+import logo from './assets/logo.png';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
+      <Image source={logo} style={styles.image} />
+      <Text style={styles.title}>Piano Simulator</Text>
+      <Link href={"/piano"} style={[styles.button, styles.buttonText]}>Play</Link>
+      {/* <StatusBar style="auto" /> */}
     </View>
   );
 }
@@ -13,8 +17,42 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
+    backgroundColor: 'goldenrod',
     alignItems: 'center',
     justifyContent: 'center',
   },
+  title: {
+    position: 'absolute',
+    backgroundColor: 'darkgoldenrod',
+    padding: 30,
+    borderRadius: 10,
+    borderColor: 'white',
+    borderWidth: 2,
+    color: 'white',
+    fontSize: 32,
+    fontWeight: 'bold',
+    bottom: 650,
+  },
+  button: {
+    position: 'absolute',
+    top: 650,
+    width: 100,
+    height: 50,
+    backgroundColor: 'darkgoldenrod',
+    borderRadius: 8,
+    borderColor: 'white',
+    borderWidth: 2,
+  },
+  buttonText: {
+    textAlign: 'center',
+    paddingVertical: 10,
+    color: 'white',
+    fontWeight: 'bold',
+    fontSize: 24,
+  },
+  image: {
+    width: '100%', 
+    height: 500,
+    marginBottom: 15,
+  }
 });
